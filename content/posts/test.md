@@ -4,12 +4,14 @@ description: Timeline of the eastern metro extension approval.
 pubDate: 2026-09-29
 author: The Storyteller
 category: Transport
-tags: [metro, transport, news]
-cover: https://picsum.photos/id/1015/1600/900
+tags:
+  - metro
+  - transport
+  - news
 toc: false
 updates: true
+date: 2026-11-30
 ---
-
 The eastern extension has been moving through the approval process since September. Updates are listed newest first.
 
 ## 29 Sep 2026 · Board approves the extension
@@ -37,10 +39,5 @@ The planning body submitted the revised route for the eastern extension.
 
 
 
+![](/uploads/wall2.jpg)
 
-
-
-
-
-
-# Testing New
